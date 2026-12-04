@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: mp3-link-downloader
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    autoDeploy: true
